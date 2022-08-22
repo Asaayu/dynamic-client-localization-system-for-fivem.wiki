@@ -1,0 +1,3 @@
+- On startup, the system will load all stringtable files from the `stringtables` folder.
+- It then creates a table of all the strings in the stringtables, with the key being the string name and the value being the string.
+- The `localize` export will then automatically localize the string based on the player's language settings.
