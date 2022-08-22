@@ -1,1 +1,9 @@
-Welcome to the dynamic-client-localization-system-for-fivem wiki!
+Table of Contents:
+1. a
+2. b
+3.
+4.
+5.
+6.
+7.
+8.
