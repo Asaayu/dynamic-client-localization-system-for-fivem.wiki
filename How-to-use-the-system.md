@@ -1,2 +1,0 @@
-The system is setup to allow for easy localization of your resources, all you need to do is create a stringtable file and add the localization keys and strings to it.
-The system will automatically load the stringtable files and generate the localization table for you.
